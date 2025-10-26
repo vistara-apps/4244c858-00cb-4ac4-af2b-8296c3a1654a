@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjkxNTIsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHgwMmVmNzkwRGQ3OTkzQTM1ZkQ4NDdDMDUzRURkQUU5NDBEMDU1NTk2In0",
+    "payload": "eyJkb21haW4iOiJkZWdlbi5zY2FuLmFwcCJ9",
+    "signature": "MHgxMGQwZGU4ZGYwZDUwZTdmMGIxN2YxMTU2NDI1MjRmZTY0MTUyZGU4ZGU1MWU0MThiYjU4ZjVmZmQxYjRjNDBiNGVlZTRhNDcwNmVmNjhlMzQ0ZGQ5MDBkYmQyMmNlMmVlZGY5ZGQ0N2JlNWRmNzMwYzUxNjE4OWVjZDJjY2Y0MDFj"
+  },
+  "frame": {
+    "version": "next",
+    "name": "DegenScan",
+    "homeUrl": "https://degen.scan.app",
+    "iconUrl": "https://degen.scan.app/icon.png",
+    "splashImageUrl": "https://degen.scan.app/splash.png",
+    "splashBackgroundColor": "#0A0A0A",
+    "webhookUrl": "https://api.degen.scan.app/farcaster/webhook",
+    "subtitle": "Discover trending Base tokens",
+    "description": "Discover, track, and discuss trending Base tokens with Farcaster insights. Get real-time sentiment analysis and community-driven due diligence.",
+    "screenshotUrls": [
+      "https://degen.scan.app/screenshots/trending.png",
+      "https://degen.scan.app/screenshots/portfolio.png",
+      "https://degen.scan.app/screenshots/insights.png"
+    ],
+    "primaryCategory": "social",
+    "tags": ["defi", "tokens", "base", "farcaster", "sentiment"],
+    "heroImageUrl": "https://degen.scan.app/og-image.png",
+    "tagline": "Discover trending Base tokens",
+    "ogTitle": "DegenScan - Base Token Discovery",
+    "ogDescription": "Discover, track, and discuss trending Base tokens with Farcaster insights.",
+    "ogImageUrl": "https://degen.scan.app/og-image.png"
+  }
+}
