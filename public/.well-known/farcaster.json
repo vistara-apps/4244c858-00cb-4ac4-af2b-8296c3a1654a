@@ -7,11 +7,11 @@
   "frame": {
     "version": "next",
     "name": "DegenScan",
-    "homeUrl": "https://degen.scan.app",
+    "homeUrl": "https://app-c3a1654a-z1gq.vercel.app",
     "iconUrl": "https://degen.scan.app/icon.png",
     "splashImageUrl": "https://degen.scan.app/splash.png",
     "splashBackgroundColor": "#0A0A0A",
-    "webhookUrl": "https://api.degen.scan.app/farcaster/webhook",
+    "webhookUrl": "https://app-c3a1654a-z1gq.vercel.app/api/webhook",
     "subtitle": "Discover trending Base tokens",
     "description": "Discover, track, and discuss trending Base tokens with Farcaster insights. Get real-time sentiment analysis and community-driven due diligence.",
     "screenshotUrls": [
@@ -20,7 +20,13 @@
       "https://degen.scan.app/screenshots/insights.png"
     ],
     "primaryCategory": "social",
-    "tags": ["defi", "tokens", "base", "farcaster", "sentiment"],
+    "tags": [
+      "defi",
+      "tokens",
+      "base",
+      "farcaster",
+      "sentiment"
+    ],
     "heroImageUrl": "https://degen.scan.app/og-image.png",
     "tagline": "Discover trending Base tokens",
     "ogTitle": "DegenScan - Base Token Discovery",
